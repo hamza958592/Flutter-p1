@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 // import 'package:flutter/widgets.dart';
-import 'package:firebase_core/firebase_core.dart';
+// import 'package:firebase_core/firebase_core.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 
 
@@ -10,7 +10,7 @@ class storedata extends StatelessWidget {
 
  Future<void> senddata() async{
  final user= FirebaseFirestore.instance;
- await user.collection('User').add({
+ await user.collection('Adduser').add({
   'name':'ali',
   'email':'ali@gmail.com'
  });

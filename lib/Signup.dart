@@ -51,7 +51,7 @@ class _SignupScreenstate extends State<SignUpScreen> {
                 controller: emailcontroller,
                 textInputAction: TextInputAction.next,
                 decoration: InputDecoration(
-                  labelText: 'Enter name',
+                  labelText: 'Enter email',
                   border: OutlineInputBorder()
                 ),
                ),
